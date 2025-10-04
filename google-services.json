@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "489538761629",
+    "project_id": "template-ed3eb",
+    "storage_bucket": "template-ed3eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489538761629:android:823d4d5fddc6ebcae5b574",
+        "android_client_info": {
+          "package_name": "com.pratyanshrana.googlesignin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "489538761629-l3suom0fvt8oqbvgb1k9g57k0cvdov76.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pratyanshrana.googlesignin",
+            "certificate_hash": "c19884245ff07a27147788fb38abf30bf173b570"
+          }
+        },
+        {
+          "client_id": "489538761629-hpo51mucukarh360mpbltato727g1n80.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq05BlXibJNUpDz_WAwdwPz2JxCZhPf_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "489538761629-hpo51mucukarh360mpbltato727g1n80.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
